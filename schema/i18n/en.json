@@ -1,0 +1,15 @@
+{
+  "plugin.keyhelp.name": "KeyHelp",
+  "plugin.keyhelp.description": "Import a certificate and optionally assign it to domains in KeyHelp.",
+  "plugin.keyhelp.access.serverUrl": "Server URL",
+  "plugin.keyhelp.access.apiKey": "API key",
+  "plugin.keyhelp.access.allowInsecureConnections": "Skip TLS certificate verification",
+  "plugin.keyhelp.deploy.certificateName": "Certificate name (defaults to the certificate domain)",
+  "plugin.keyhelp.deploy.domainIds": "Domain IDs (comma-separated, required for panel login)",
+  "plugin.keyhelp.deploy.ownerId": "Certificate owner ID (API key mode only, optional)",
+  "plugin.keyhelp.access.authMethod": "Authentication method",
+  "plugin.keyhelp.access.authMethod.apiKey": "API key",
+  "plugin.keyhelp.access.authMethod.password": "Panel username and password",
+  "plugin.keyhelp.access.username": "Username",
+  "plugin.keyhelp.access.password": "Password"
+}

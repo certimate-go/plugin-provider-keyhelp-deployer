@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "keyhelp",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "serverUrl",
+        "valueType": "text",
+        "required": true,
+        "inputType": "url",
+        "labelKey": "plugin.keyhelp.access.serverUrl"
+      },
+      {
+        "name": "authMethod",
+        "valueType": "radio",
+        "labelKey": "plugin.keyhelp.access.authMethod",
+        "default": "apiKey",
+        "required": true,
+        "options": [
+          {
+            "value": "apiKey",
+            "labelKey": "plugin.keyhelp.access.authMethod.apiKey"
+          },
+          {
+            "value": "password",
+            "labelKey": "plugin.keyhelp.access.authMethod.password"
+          }
+        ]
+      },
+      {
+        "name": "username",
+        "valueType": "text",
+        "required": true,
+        "labelKey": "plugin.keyhelp.access.username",
+        "visibleWhen": [
+          {
+            "field": "authMethod",
+            "op": "eq",
+            "values": [
+              "password"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "password",
+        "valueType": "secret",
+        "secret": true,
+        "required": true,
+        "labelKey": "plugin.keyhelp.access.password",
+        "visibleWhen": [
+          {
+            "field": "authMethod",
+            "op": "eq",
+            "values": [
+              "password"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "apiKey",
+        "valueType": "secret",
+        "required": true,
+        "secret": true,
+        "labelKey": "plugin.keyhelp.access.apiKey",
+        "visibleWhen": [
+          {
+            "field": "authMethod",
+            "op": "eq",
+            "values": [
+              "apiKey"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "allowInsecureConnections",
+        "valueType": "switch",
+        "required": false,
+        "labelKey": "plugin.keyhelp.access.allowInsecureConnections"
+      }
+    ]
+  }
+}

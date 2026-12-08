@@ -1,0 +1,16 @@
+{
+  "access_provider_type": "keyhelp",
+  "binary": "keyhelp.exe",
+  "capability": "deploy",
+  "category": "website",
+  "description": "Import a certificate and optionally assign it to domains in KeyHelp.",
+  "display_name_key": "plugin.keyhelp.name",
+  "icon": "logo.svg",
+  "priority": 100,
+  "protocol_version": 4,
+  "provider_type": "keyhelp",
+  "usages": [
+    "hosting"
+  ],
+  "version": "0.1.0"
+}
