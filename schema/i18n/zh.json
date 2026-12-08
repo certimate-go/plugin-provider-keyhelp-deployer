@@ -1,0 +1,15 @@
+{
+  "plugin.keyhelp.name": "KeyHelp",
+  "plugin.keyhelp.description": "在 KeyHelp 中导入证书，并可将其分配给域名。",
+  "plugin.keyhelp.access.serverUrl": "服务器 URL",
+  "plugin.keyhelp.access.apiKey": "API 密钥",
+  "plugin.keyhelp.access.allowInsecureConnections": "跳过 TLS 证书验证",
+  "plugin.keyhelp.deploy.certificateName": "证书名称（默认使用证书域名）",
+  "plugin.keyhelp.deploy.domainIds": "域名 ID（逗号分隔，面板登录时必填）",
+  "plugin.keyhelp.deploy.ownerId": "证书所属用户 ID（仅适用于 API 密钥方式，可选）",
+  "plugin.keyhelp.access.authMethod": "身份验证方式",
+  "plugin.keyhelp.access.authMethod.apiKey": "API 密钥",
+  "plugin.keyhelp.access.authMethod.password": "面板用户名和密码",
+  "plugin.keyhelp.access.username": "用户名",
+  "plugin.keyhelp.access.password": "密码"
+}

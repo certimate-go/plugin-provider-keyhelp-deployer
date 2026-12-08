@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "keyhelp",
+  "category": "deploy",
+  "schema": {
+    "columns": [
+      {
+        "name": "certificateName",
+        "valueType": "text",
+        "required": false,
+        "labelKey": "plugin.keyhelp.deploy.certificateName"
+      },
+      {
+        "name": "domainIds",
+        "valueType": "text",
+        "required": false,
+        "labelKey": "plugin.keyhelp.deploy.domainIds"
+      },
+      {
+        "name": "ownerId",
+        "valueType": "digit",
+        "required": false,
+        "labelKey": "plugin.keyhelp.deploy.ownerId"
+      }
+    ]
+  }
+}
